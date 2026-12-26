@@ -1,8 +1,26 @@
+<img src=".github/readme-banner.svg" width="100%" alt="Personal Portfolio · HTML, CSS, JavaScript">
+
 # Mujeeb Ur Rehman · Personal portfolio
 
 This is the static HTML and CSS edition of my portfolio. The page introduces my computer science background, education, skills and projects, with a contact section at the end.
 
 [View the page source](index.html) · [Explore the Next.js edition](https://github.com/mujeeb-ali/mujeeb_ur_rehman_portfolio)
+
+[![Portfolio project gallery](.github/preview.svg)](https://mujeeb-ali.github.io/#projects)
+
+[Explore the project gallery](https://mujeeb-ali.github.io/#projects)
+
+## How the page loads
+
+Open the Projects link and watch the URL change to `#projects`. The browser moves to a section of the same document.
+
+```mermaid
+flowchart LR
+A[index.html] --> B[Browser]
+C[Profile image] --> B
+D[Tailwind and icons] --> B
+B --> E[Page sections]
+```
 
 ## Preview locally
 
