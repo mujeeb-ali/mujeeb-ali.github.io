@@ -1,37 +1,25 @@
-# Mujeeb ur Rehman – Personal Portfolio
+# Mujeeb Ur Rehman · Personal portfolio
 
-This is my personal portfolio website showcasing my skills, projects, education, and contact information.  
-The site is built using **HTML**, **Tailwind CSS**, and **Font Awesome** icons, with a small amount of JavaScript for interactivity.
+This is the static HTML and CSS edition of my portfolio. The page introduces my computer science background, education, skills and projects, with a contact section at the end.
 
-## 📂 Features
+[View the page source](index.html) · [Explore the Next.js edition](https://github.com/mujeeb-ali/mujeeb_ur_rehman_portfolio)
 
-- **Responsive Design** – Works on mobile, tablet, and desktop devices
-- **Smooth Scrolling Navigation** – Easy navigation between sections
-- **Animated Typewriter Effect** – Dynamic name & title display on the hero section
-- **Skills Section** – Visual skill bars with animation
-- **Projects Showcase** – Cards for each project with tech tags
-- **Contact Information** – Email, phone, address, and social media links
-- **Back-to-Top Button** – Quick navigation to the top of the page
+## Preview locally
 
-## 🛠️ Technologies Used
 
-- **HTML5**
-- **Tailwind CSS** (via CDN)
-- **Font Awesome** icons
-- **JavaScript** for animations and interactivity
+```sh
+git clone https://github.com/mujeeb-ali/mujeeb-ali.github.io.git
+cd mujeeb-ali.github.io
+```
 
-## 📷 Sections Overview
+Open `index.html` in a browser, or serve the project with Python 3.
 
-1. **Home** – Introduction with profile picture and call-to-action buttons.
-2. **About Me** – Personal introduction and background.
-3. **Skills** – Technical and professional skills with progress bars.
-4. **Education** – Timeline of academic achievements.
-5. **Projects** – Portfolio of projects with descriptions and technologies used.
-6. **Contact** – Contact details and form to reach out.
-7. **Footer** – Social media links and copyright.
+```sh
+python -m http.server 8000 --bind 127.0.0.1
+```
 
-## 🚀 How to Run Locally
+Visit [localhost:8000](http://127.0.0.1:8000). No package installation or build step is required.
 
-1. Clone the repository:
-   ```bash
-   git clone https://mujeeb-ali/mujeeb-ur-rehman.github.io.git
+## Update the page
+
+Edit the sections in [index.html](index.html), check the styling in [style.css](style.css) and keep [me1.jpg](me1.jpg) beside the page. After editing, check the navigation links to Home, About, Skills, Education, Projects and Contact at desktop and mobile widths.
